@@ -1,4 +1,13 @@
 # InSDN Dataset ML Exploration
+Group 4
+group members:
+23BCE10385 RITIK MANGAWA
+23BCE10389 SWASTI BANSAL
+23BCE10409 ANSH SINGH
+23BCE10416 SOUMYODIP BHATTACHARYA
+23BCE10418 FAROOQUE AZAM
+23BCE10422 PRIYA SAHU
+
 
 This repository contains a machine learning notebook for exploring and modeling the InSDN dataset. It includes dataset loading, cleaning, EDA, visualization, preprocessing, and model comparison.
 
